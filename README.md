@@ -87,7 +87,7 @@ failed-login-detector/
 ## Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/failed-login-detector.git
+git clone https://github.com/mahmoudnazmy/bash-failed-login-detector.git
 ```
 
 ---
@@ -95,7 +95,7 @@ git clone https://github.com/yourusername/failed-login-detector.git
 ## Navigate Into the Project
 
 ```bash
-cd failed-login-detector
+cd bash-failed-login-detector
 ```
 
 ---
@@ -187,35 +187,6 @@ This project helps improve:
 
 ---
 
-# 💡 Future Improvements
-
-Planned features:
-
-- 🚨 Brute-force attack alerts
-- 📁 Custom log file support
-- 📝 Logging system
-- 📊 Attack statistics
-- 🌍 Geolocation lookup for IPs
-- 📤 Export reports
-- ⏰ Real-time monitoring mode
-
----
-
-# 🛡️ Example Use Cases
-
-- SOC Analyst practice
-- Linux security monitoring
-- SSH attack detection
-- Log parsing exercises
-- Bash scripting portfolio projects
-
----
-
-# 📜 License
-
-This project is licensed under the MIT License.
-
----
 
 # 👨‍💻 Author
 
